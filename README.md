@@ -1,22 +1,14 @@
-# Milad Akbari
+<picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/alpine-mobile-dark.svg">
+  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/alpine-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/alpine-dark.svg">
+  <img alt="Milad Akbari — Product Engineer · Full Stack &amp; Applied AI · Munich, Germany" src="./assets/alpine-light.svg" width="100%">
+</picture>
 
-**Product Engineer · Full Stack & Applied AI**
+### I love building software with the people who use it.
 
-I build products from idea to production, across web applications, backend systems and applied AI.
+At [Aampere](https://www.aampere.com/), I work on the platform dealers use to buy electric cars. When a seller turned down an offer, the conversation used to end there. I built a way for both sides to keep negotiating.
 
-## Start here
+I’m also building AI agents that flag conflicting details in vehicle listings so our reviewers know where to look.
 
-| Project | Try it |
-| --- | --- |
-| [expense-review-agent](https://github.com/milad-codes/expense-review-agent) | Explore a LangGraph.js workflow with deterministic policy checks and human review that survives restarts. [Run the demo without an API key](https://github.com/milad-codes/expense-review-agent#try-it-without-an-api-key). |
-| [pg-readonly-mcp](https://github.com/milad-codes/pg-readonly-mcp) | Give an AI assistant bounded, read-only PostgreSQL access. [Try the synthetic shop database](https://github.com/milad-codes/pg-readonly-mcp#try-it-with-the-demo-database). |
-| [nest-booking-service](https://github.com/milad-codes/nest-booking-service) | Explore database-enforced booking constraints, idempotent retries and refresh-token rotation. [Run the Docker walkthrough](https://github.com/milad-codes/nest-booking-service#run-it-with-docker). |
-
-Feedback and small fixes are welcome in the linked repositories.
-
-## About me
-
-I'm a Product Engineer at [Aampere](https://www.aampere.com)&#8201;<sup><img src="./assets/aampere-lightning.png" width="20" height="20" align="middle" alt="Aampere"></sup>, building its Dealer Platform for the European EV market: NestJS services, PostgreSQL data models, Next.js features and AI workflows with LangChain, LangGraph and MCP.
-
-
-
+[Portfolio](https://www.miladcodes.com/) &nbsp;·&nbsp; [Writing](https://www.miladcodes.com/blog) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/miladcodes/) &nbsp;·&nbsp; [Say hello](https://www.miladcodes.com/contact)

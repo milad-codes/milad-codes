@@ -1,6 +1,6 @@
 # Milad Akbari
 
-**Full Stack AI Engineer in Munich**
+**Product Engineer in Munich**
 
 Follow for practical TypeScript projects on AI workflows, PostgreSQL and backend reliability.
 
@@ -16,7 +16,7 @@ Feedback and small fixes are welcome in the linked repositories.
 
 ## About me
 
-I'm a Full Stack Developer at [Aampere](https://www.aampere.com)&#8201;<sup><img src="./assets/aampere-lightning.png" width="20" height="20" align="middle" alt="Aampere"></sup>, building its Dealer Platform for the European EV market: NestJS services, PostgreSQL data models, Next.js features and AI workflows with LangChain, LangGraph and MCP.
+I'm a Product Engineer at [Aampere](https://www.aampere.com)&#8201;<sup><img src="./assets/aampere-lightning.png" width="20" height="20" align="middle" alt="Aampere"></sup>, building its Dealer Platform for the European EV market: NestJS services, PostgreSQL data models, Next.js features and AI workflows with LangChain, LangGraph and MCP.
 
 
 

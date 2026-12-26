@@ -1,8 +1,8 @@
 # Milad Akbari
 
-**Product Engineer in Munich**
+**Product Engineer · Full Stack & Applied AI**
 
-Follow for practical TypeScript projects on AI workflows, PostgreSQL and backend reliability.
+I build products from idea to production, across web applications, backend systems and applied AI.
 
 ## Start here
 

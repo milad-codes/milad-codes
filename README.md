@@ -1,14 +1,12 @@
 <picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/alpine-mobile-dark.svg">
-  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/alpine-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/alpine-dark.svg">
-  <img alt="Milad Akbari — Product Engineer · Full Stack &amp; Applied AI · Munich, Germany" src="./assets/alpine-light.svg" width="100%">
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/portrait-mobile-dark.webp">
+  <source media="(max-width: 760px) and (prefers-color-scheme: light)" srcset="./assets/portrait-mobile-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.webp">
+  <img alt="I build AI that shows its work. Applied AI, RAG and MCP. Portrait holding a certificate that reads “Still committed. 2015 → HEAD”." src="./assets/portrait-light.webp" width="100%">
 </picture>
 
-### I love building software with the people who use it.
+At <img src="./assets/aampere-lightning.png" width="18" height="18" align="absmiddle" alt="">[Aampere](https://www.aampere.com/), I build software for electric vehicle auctions across Europe. I’m working on AI agents that show reviewers where the details in a vehicle listing don’t add up.
 
-At [Aampere](https://www.aampere.com/), I work on the platform dealers use to buy electric cars. When a seller turned down an offer, the conversation used to end there. I built a way for both sides to keep negotiating.
+I use dealer feedback and auction data to decide what to build. I own features from the first prototype to production, then measure whether more auctions turn into sales.
 
-I’m also building AI agents that flag conflicting details in vehicle listings so our reviewers know where to look.
-
-[Portfolio](https://www.miladcodes.com/) &nbsp;·&nbsp; [Writing](https://www.miladcodes.com/blog) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/miladcodes/) &nbsp;·&nbsp; [Say hello](https://www.miladcodes.com/contact)
+[Portfolio](https://www.miladcodes.com/) &nbsp;·&nbsp; [Writing](https://www.miladcodes.com/blog) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/miladcodes/) &nbsp;·&nbsp; [Contact](https://www.miladcodes.com/contact)

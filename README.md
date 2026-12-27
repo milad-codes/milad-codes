@@ -5,8 +5,22 @@
   <img alt="I build AI that shows its work. GenAI, AI Agents, Automation and MCP. TypeScript, Python, React and PostgreSQL. Illustrated portrait against the Kabul hillside holding a certificate that reads “So do I” above “2015 → HEAD”." src="https://raw.githubusercontent.com/milad-codes/milad-codes/5137598b40efecf302fb3f7d2236cdbef31a8b0f/assets/portrait-light.webp" width="100%">
 </picture>
 
-At <img src="./assets/aampere-lightning.png" width="18" height="18" align="absmiddle" alt="">[Aampere](https://www.aampere.com/), I build products for the European EV market, owning features end to end, from identifying customer problems to shipping solutions and measuring business impact.
+I'm a **full-stack product engineer** passionate about generative AI, intelligent automation and building products from the first customer conversation to production.
 
-I'm particularly excited about automating complex workflows with generative AI. I've built MCP servers to simplify QA and am developing AI agents that help reviewers identify inconsistencies in vehicle listings.
+My favorite problems start with someone saying, *“We still do this manually.”*
+
+What draws me to **forward-deployed engineering** is working directly with customers, understanding their workflows and turning complex business problems into software that makes their everyday work easier.
+
+At <img src="./assets/aampere-lightning.png" width="18" height="18" align="absmiddle" alt="">[Aampere](https://www.aampere.com/), I build software and AI-powered workflows for the European EV market.
+
+#### What I build
+
+- **AI Agents** — Multi-step workflows with tool calling, reasoning and human oversight.
+- **RAG Systems** — Connecting language models to relevant knowledge and verifiable sources.
+- **MCP Servers** — Connecting AI assistants with real-world tools, APIs and databases.
+- **Intelligent Automation** — Transforming repetitive business processes into reliable automated workflows.
+- **Full-Stack Products** — I work primarily with TypeScript and Python, building web applications, backend services and AI-powered workflows from prototype to production.
+
+I'm especially curious about how AI can amplify human capabilities while keeping people in control.
 
 [Portfolio](https://www.miladcodes.com/) &nbsp;·&nbsp; [Writing](https://www.miladcodes.com/blog) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/miladcodes/) &nbsp;·&nbsp; [Contact](https://www.miladcodes.com/contact)

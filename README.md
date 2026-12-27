@@ -5,7 +5,7 @@
   <img alt="I build AI that shows its work. GenAI, AI Agents, Automation and MCP. TypeScript, Python, React and PostgreSQL. Illustrated portrait against the Kabul hillside holding a certificate that reads “So do I” above “2015 → HEAD”." src="https://raw.githubusercontent.com/milad-codes/milad-codes/5137598b40efecf302fb3f7d2236cdbef31a8b0f/assets/portrait-light.webp" width="100%">
 </picture>
 
-I'm a **full-stack product engineer** passionate about generative AI, intelligent automation and building products from the first customer conversation to production.
+I'm a **Fullstack Engineer** passionate about generative AI, intelligent automation and building products from the first customer conversation to production.
 
 My favorite problems start with someone saying, *“We still do this manually.”*
 
